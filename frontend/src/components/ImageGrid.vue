@@ -26,6 +26,8 @@
 </template>
 
 <script setup lang="ts">
+import ImageCard from './ImageCard.vue'
+
 defineProps<{
   images: any[]
   loading: boolean

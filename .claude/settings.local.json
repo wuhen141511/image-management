@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git -C /root/workspace/example add frontend/src/components/)",
+      "Bash(git -C:*)",
+      "Bash(pip install:*)",
+      "Bash(uv pip:*)",
+      "Bash(uv venv:*)",
+      "Bash(source .venv/bin/activate)",
+      "Bash(python -c \"from database import engine; print\\(''DB connection OK''\\)\")",
+      "Bash(python init_db.py)",
+      "Bash(curl:*)",
+      "Bash(pkill -f \"uvicorn main:app\")",
+      "Bash(npm install:*)",
+      "Bash(python3 -c \"import sys,json; print\\(json.load\\(sys.stdin\\)[''''access_token'''']\\)\")",
+      "Bash(TOKEN=\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwMzliNTAyNC02Yjk3LTRiMzEtOTNjMy0zZWZlZGFhNDYwYjciLCJ1c2VybmFtZSI6ImFkbWluIiwicm9sZSI6ImFkbWluIiwiZXhwIjoxNzc0MzI5OTI0fQ.NSYCvuaSeN0gAvtkflasxAZT2bl8jS_yse3jBLHXSmY\" curl -s http://localhost:8000/api/images -H \"Authorization: Bearer $TOKEN\")",
+      "Bash(python3 -m json.tool)",
+      "Bash(TOKEN=\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwMzliNTAyNC02Yjk3LTRiMzEtOTNjMy0zZWZlZGFhNDYwYjciLCJ1c2VybmFtZSI6ImFkbWluIiwicm9sZSI6ImFkbWluIiwiZXhwIjoxNzc0MzI5OTI0fQ.NSYCvuaSeN0gAvtkflasxAZT2bl8jS_yse3jBLHXSmY\" curl -s http://localhost:8000/api/images -H \"Authorization: Bearer $TOKEN\" -H \"Origin: http://localhost:3000\")"
+    ]
+  }
+}
